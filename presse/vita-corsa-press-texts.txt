@@ -28,7 +28,7 @@ FACT SHEET
 
 Name: Vita Corsa
 What it is: Free, unofficial career mod
-Game: Assetto Corsa EVO (Steam), tested with AC EVO 0.9.1
+Game: Assetto Corsa EVO (Steam), tested with AC EVO 0.10.1
 Platform: Windows
 Price: Free
 Languages: English, German and Italian

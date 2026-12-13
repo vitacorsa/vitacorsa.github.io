@@ -1,8 +1,7 @@
 {
- "version": "0.7.1",
+ "version": "0.7.2",
  "changes": [
-  "Licence tests: since AC EVO 0.10 a run through the finish gate was not scored and no result appeared in the pits.",
-  "Race engineer: since AC EVO 0.10 he had no sector times to report.",
-  "Race engineer: after two almost equal laps he sometimes read out the sectors of the lap before."
+  "Every licence test starts at its own start: On circuits with more than one licence test the car could stand at the start of another test, the lights stayed off and no time was taken, among them B-2 and B-5 at Brands Hatch.",
+  "Try again counts on its own: A second attempt with Try again kept the clock of the first run and ended with a huge time."
  ]
 }

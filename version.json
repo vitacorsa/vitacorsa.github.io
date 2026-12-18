@@ -1,7 +1,6 @@
 {
- "version": "0.7.2",
+ "version": "0.7.3",
  "changes": [
-  "Every licence test starts at its own start: On circuits with more than one licence test the car could stand at the start of another test, the lights stayed off and no time was taken, among them B-2 and B-5 at Brands Hatch.",
-  "Try again counts on its own: A second attempt with Try again kept the clock of the first run and ended with a huge time."
+  "Start gates and barriers in the right place: In the licence tests the start and finish gates, the barriers and the lights now follow the slope of the road, and your car starts in line with its gate."
  ]
 }

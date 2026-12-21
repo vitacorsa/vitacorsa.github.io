@@ -1,6 +1,7 @@
 {
- "version": "0.7.3",
+ "version": "0.7.4",
  "changes": [
-  "Start gates and barriers in the right place: In the licence tests the start and finish gates, the barriers and the lights now follow the slope of the road, and your car starts in line with its gate."
+  "Cup standings panel without a stutter: The cup standings panel now appears smoothly the first time it shows in a race.",
+  "Menus keep every click: Every click and arrow key in the career menus counts again, also with wheels, pads or other devices connected."
  ]
 }

@@ -4,12 +4,12 @@ Free, unofficial career mode for Assetto Corsa EVO: licences and licence tests, 
 
 **Website and download: https://vitacorsa.github.io**
 
-Latest version: **0.7.3** (18 December 2026) · [Download VitaCorsa-0.7.3.zip](https://github.com/vitacorsa/vitacorsa.github.io/releases/download/v0.7.3/VitaCorsa-0.7.3.zip) · [All releases](https://github.com/vitacorsa/vitacorsa.github.io/releases)
+Latest version: **0.7.4** (21 December 2026) · [Download VitaCorsa-0.7.4.zip](https://github.com/vitacorsa/vitacorsa.github.io/releases/download/v0.7.4/VitaCorsa-0.7.4.zip) · [All releases](https://github.com/vitacorsa/vitacorsa.github.io/releases)
 
 | File | SHA-256 |
 |---|---|
-| VitaCorsa-0.7.3.zip | `21d4e8ff2a53399ed2c71cb655eeb41c06f3489ca70358e2b618584029b8aa94` |
-| VitaCorsa-Setup-0.7.3.exe (inside the ZIP) | `99383438e23ef755b8954e66321952c56f793e985914aab66495fcb6818044b0` |
+| VitaCorsa-0.7.4.zip | `58481939538bd937a5150c28d2c092b00df530c4198b8e6b7152b62138a93bce` |
+| VitaCorsa-Setup-0.7.4.exe (inside the ZIP) | `1e6d8d9aae0993349695cebf01ea00759c33437b9545ce6027103692175d2aba` |
 
 This repository hosts the Vita Corsa website and its downloads. The mod's source code is not public.
 
